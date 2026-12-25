@@ -4,6 +4,10 @@
 
 ![Results of a run](screenshots/results.png)
 
+## Download
+
+[**TestButton 2.1.0 beta for Windows**](https://github.com/Ahshika/TestButton/releases/tag/v2.1.0-beta) (13 MB). Read the notes there first: some parts are not tested yet.
+
 ## What it does
 
 - **One window for many kinds of program:** console programs, Windows programs with a window, websites, APIs, Android apps, source-code projects, hardware description code and boards.
@@ -68,7 +72,7 @@ This is a showcase. It holds the interface and the general parts of the code:
 | `app/i18n.py`, `app/places.py`, `app/window.py`, `app/main.py` | Languages, folders, the window, the start |
 | `example/` | A small program and sample scenario files |
 
-The test engine and the setup are not published, so **the code here does not run on its own**.
+The test engine's code is not published, so **the code here does not run on its own**. To use the program, download the setup.
 
 ## Status
 
@@ -82,4 +86,4 @@ Known limits:
 
 ## Rights
 
-Copyright © 2026 Ahmed Hassan. All rights reserved. The code is here to be read; no licence is given to copy, change or redistribute it.
+Copyright © 2026 Ahmed Hassan. All rights reserved. The code is here to be read; no licence is given to copy, change or redistribute it. The setup is free to download and use, under the terms on its release page.

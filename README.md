@@ -6,7 +6,7 @@
 
 ## Download
 
-[**TestButton 2.1.0 beta for Windows**](https://github.com/Ahshika/TestButton/releases/tag/v2.1.0-beta) (13 MB). Read the notes there first: some parts are not tested yet.
+[**TestButton 2.2.0 for Windows**](https://github.com/Ahshika/TestButton/releases/tag/v2.2.0) (13 MB). The notes there say what is new and what has not been tried yet.
 
 ## What it does
 
@@ -18,7 +18,8 @@
 - **An honest report.** A check that could not run is shown as *Not tested*, never as passed.
 - **History:** compare two runs, run only the failed tests again, export a PDF.
 - **Arabic and English, light and dark.**
-- **A Windows setup** where you choose only the tools you work with.
+- **A Windows setup** that shows everything it installs. Choose whole groups or single tools; they come from their official sites and are connected by themselves.
+- **Add your own tester:** choose a testing program you downloaded, and it runs in every test and is in the report.
 
 ## A scenario
 
@@ -76,13 +77,13 @@ The test engine's code is not published, so **the code here does not run on its 
 
 ## Status
 
-Version 2.1.0, for Windows. Its own test suite last finished with 317 passed and 0 failed on Windows 11, before the program icon was added.
+Version 2.2.0, for Windows. Its own test suite finished with 455 passed, 0 failed and 1 skipped on Windows 11.
 
 Known limits:
 
-- Installing the tools from the internet through the setup has not been tested.
+- Installing the tools from the internet was tried with 9 of the 58 tools. The others have not been tried from their real sites.
 - The setup has not been tried on a clean computer.
-- Tests run on a copy, but this is not a sandbox. Do not test a program you do not trust.
+- Tests run on a copy, but this is not a sandbox. Do not test a program you do not trust, and add only testers you trust.
 
 ## Rights
 

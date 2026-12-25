@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval'; style-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TestButton</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <div class="brand"><span class="logo">✓</span><span>TestButton</span></div>
+  <nav id="nav">
+    <button data-page="test" class="on" data-t="nav_test"></button>
+    <button data-page="results" data-t="nav_results"></button>
+    <button data-page="history" data-t="nav_history"></button>
+    <button data-page="tools" data-t="nav_tools"></button>
+    <button data-page="settings" data-t="nav_settings"></button>
+  </nav>
+  <div class="switches">
+    <button id="lang" class="ghost"></button>
+    <button id="theme" class="ghost"></button>
+  </div>
+</aside>
+
+<main>
+  <div id="toast" role="alert" hidden></div>
+
+  <section id="page-test">
+    <header><h1 data-t="test_title"></h1><p data-t="test_sub"></p></header>
+    <div class="card">
+      <label data-t="project"></label>
+      <div class="row">
+        <select id="projects"></select>
+        <input id="project-name" data-tp="project_name">
+        <button id="project-save" data-t="save"></button>
+        <button id="project-delete" class="ghost" data-t="delete"></button>
+      </div>
+      <label for="program" data-t="program"></label>
+      <div class="row">
+        <input id="program" class="path" dir="ltr" data-tp="program_hint">
+        <button id="pick-file" data-t="file"></button>
+        <button id="pick-folder" data-t="folder"></button>
+      </div>
+      <label for="scenarios" data-t="scenario_file"></label>
+      <div class="row">
+        <input id="scenarios" class="path" dir="ltr">
+        <button id="pick-scenarios" data-t="file"></button>
+        <button id="example" data-t="example"></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="between">
+        <h2 data-t="editor"></h2>
+        <div class="row">
+          <select id="template"></select>
+          <button id="add-template" data-t="add"></button>
+          <button id="load-text" class="ghost" data-t="load"></button>
+          <button id="save-text" data-t="save_file"></button>
+        </div>
+      </div>
+      <textarea id="text" spellcheck="false" dir="auto" data-tp="editor_hint"></textarea>
+      <ul id="mistakes" class="bad"></ul>
+    </div>
+
+    <details class="card">
+      <summary data-t="choose_checks"></summary>
+      <label class="tick"><input type="checkbox" id="only"><span data-t="only_scenarios"></span></label>
+      <div id="checks"></div>
+    </details>
+
+    <div class="actions">
+      <button id="run" class="primary" data-t="run"></button>
+    </div>
+  </section>
+
+  <section id="page-results" hidden>
+    <header><h1 data-t="results_title"></h1><p id="status"></p></header>
+    <div class="progress"><div id="bar"></div></div>
+    <div id="counts" class="stats"></div>
+    <div class="row">
+      <button id="stop" class="danger" data-t="stop" disabled></button>
+      <button id="open-report" data-t="open_report" disabled></button>
+      <button id="export-pdf" data-t="export_pdf" disabled></button>
+      <button id="open-folder" class="ghost" data-t="open_folder" disabled></button>
+      <button id="rerun" data-t="rerun" disabled></button>
+      <select id="filter"></select>
+    </div>
+    <div id="results"></div>
+  </section>
+
+  <section id="page-history" hidden>
+    <header><h1 data-t="history_title"></h1><p data-t="history_sub"></p></header>
+    <div class="row"><button id="compare" data-t="compare" disabled></button></div>
+    <div id="compared"></div>
+    <div id="history"></div>
+  </section>
+
+  <section id="page-tools" hidden>
+    <header><h1 data-t="tools_title"></h1><p data-t="tools_sub"></p></header>
+    <h2 data-t="kit_title"></h2>
+    <div class="card">
+      <p data-t="kit_sub"></p>
+      <div id="kit" class="grid"></div>
+      <label id="android-ask" hidden><input type="checkbox" id="android-ok"> <span data-t="android_ok"></span> <code dir="ltr">https://developer.android.com/studio/terms</code></label>
+      <div class="row"><button id="kit-get" class="primary" data-t="kit_get" disabled></button><button id="kit-all" data-t="kit_all"></button><button id="kit-stop" data-t="kit_stop" hidden></button><span id="kit-sum" class="muted"></span></div>
+      <p id="kit-text" role="status"></p>
+      <ul id="kit-failed"></ul>
+    </div>
+    <h2 data-t="devices"></h2>
+    <div id="devices" class="grid"></div>
+    <div id="tools"></div>
+  </section>
+
+  <section id="page-settings" hidden>
+    <header><h1 data-t="nav_settings"></h1></header>
+    <div class="card">
+      <label for="set-lang" data-t="language"></label>
+      <select id="set-lang"><option value="ar">العربية</option><option value="en">English</option></select>
+      <label for="set-theme" data-t="theme"></label>
+      <select id="set-theme"><option value="system" data-t="theme_system"></option><option value="light" data-t="theme_light"></option><option value="dark" data-t="theme_dark"></option></select>
+      <p><span data-t="data_folder"></span>: <code id="data" dir="ltr"></code></p>
+      <p class="muted" data-t="safety"></p>
+    </div>
+  </section>
+</main>
+<script src="strings.js"></script>
+<script src="app.js"></script>
+<script src="pages.js"></script>
+<script src="kit.js"></script>
+</body>
+</html>
